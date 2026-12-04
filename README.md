@@ -9,7 +9,7 @@ A vizsgálat menete:
 3. Egy egyszerű összeadó függvény lépésről lépésre való végigkövetése a fordítás során (tokenizálás, nyelvtani és típusellenőrzés, optimalizálás, tárgykód és linkelés).
 4. Rövid összevetés bájtkódos megközelítéssel.
 
-- **1. dia – Címoldal:** 
+- **1. dia – Címoldal** 
   
 - **2. dia – Fordítás vs. interpretálás:** Alapvető különbségek (fókusz: fordítás)
   
@@ -25,12 +25,12 @@ A vizsgálat menete:
   
 - **8. dia – Lexikai és szintaktikai elemzés:** Tokenek, zárójelek, pontosvessző
   
-- **9. dia – Szemantikai elemzés:** 
+- **9. dia – Szemantikai elemzés** 
   
-- **10. dia – Köztes kód és optimalizálás:** 
+- **10. dia – Köztes kód és optimalizálás** 
   
-- **11. dia – Futtatható fájl:**
+- **11. dia – Futtatható fájl**
   
-- **12. dia – Python kitekintés:** 
+- **12. dia – Python kitekintés** 
   
-- **13. dia – Zárás:** 
+- **13. dia – Zárás** 
