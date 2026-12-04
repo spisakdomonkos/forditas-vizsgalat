@@ -21,7 +21,7 @@ A vizsgálat menete:
   ↓
 - **6. dia – Parancsszavak és kettes számrendszer:** Beépített szabályok, gépi kód
   ↓
-- **7. dia – Példaprogram 
+- **7. dia – Példaprogram**
   ↓
 - **8. dia – Lexikai és szintaktikai elemzés:** Tokenek, zárójelek, pontosvessző
   ↓
