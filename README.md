@@ -11,7 +11,7 @@ A vizsgálat menete:
 
 - **1. dia – Címoldal** 
   
-- **2. dia – Fordítás vs. interpretálás:** Alapvető különbségek (fókusz: fordítás)
+- **2. dia – Fordítás vs. interpretálás:** Alapvető különbségek 
   
 - **3. dia – Fordítóprogram 4 fő feladata:** Feldolgozás, ellenőrzés, átalakítás, tárgykód
   
