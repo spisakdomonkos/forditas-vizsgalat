@@ -10,27 +10,27 @@ A vizsgálat menete:
 4. Rövid összevetés bájtkódos megközelítéssel.
 
 - **1. dia – Címoldal:** 
-  ↓
+  
 - **2. dia – Fordítás vs. interpretálás:** Alapvető különbségek (fókusz: fordítás)
-  ↓
+  
 - **3. dia – Fordítóprogram 4 fő feladata:** Feldolgozás, ellenőrzés, átalakítás, tárgykód
-  ↓
+  
 - **4. dia – Ismert fordítóprogramok:** Nyelv vs. fordító (GCC, Clang/LLVM, MSVC, rustc)
-  ↓
+  
 - **5. dia – Fordítás 6 lépése:** Lexikai, szintaktikai, szemantikai, IR, optimalizálás, célkód
-  ↓
+  
 - **6. dia – Parancsszavak és kettes számrendszer:** Beépített szabályok, gépi kód
-  ↓
+  
 - **7. dia – Példaprogram**
-  ↓
+  
 - **8. dia – Lexikai és szintaktikai elemzés:** Tokenek, zárójelek, pontosvessző
-  ↓
+  
 - **9. dia – Szemantikai elemzés:** 
-  ↓
+  
 - **10. dia – Köztes kód és optimalizálás:** 
-  ↓
+  
 - **11. dia – Futtatható fájl:**
-  ↓
+  
 - **12. dia – Python kitekintés:** 
-  ↓
+  
 - **13. dia – Zárás:** 
