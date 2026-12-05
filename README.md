@@ -14,8 +14,6 @@ A vizsgálat menete:
 
 ## 2. Diasor vázlat és miről fogok beszélni
 
-## 2. Diasor vázlat és miről fogok beszélni
-
 - **1. dia – Címoldal**
 - **2. dia – Alapvető különbség: Fordítás és bájtkód-végrehajtás**
   - *Miről beszélek:* Natív fordítás (C: előzetes fordítás, fordítási idejű hibaszűrés, közvetlen hardveres futás) vs. bájtkód + PVM (Python: bájtkód, futásidejű virtuális gép, `__pycache__` gyorsítótár).
