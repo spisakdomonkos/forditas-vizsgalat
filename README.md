@@ -5,7 +5,6 @@
 A vizsgálat célja a programfordítás működésének megismerése és bemutatása egy konkrét, kis példaprogramon keresztül. A fókusz a **fordítási folyamaton** van: attól kezdve, hogy a programozó beírja a forráskódot, egészen addig, amíg a gép számára futtatható formává alakul.
 
 A vizsgálat menete:
-A vizsgálat menete:
 1. A fordítóprogram fő szerepének és a fordítási fázisok (lexikai, szintaktikai, szemantikai elemzés, köztes kód, optimalizálás, célkód) tisztázása, valamint annak bemutatása, hogyan jut el a forráskód a kettes számrendszerű gépi utasításokig.
 2. Egy kétfájlos C példaprogram (`osszead.c` és `main.c`) végigkövetése a build lépésein (`-E` előfeldolgozás `.i`, `-S` fordítás `.s`, `-c` assemblálás `.o`), majd linkelése (`ld`) futtatható binárissá (`nm` szimbólumok vizsgálatával).
 3. Az optimalizálás hatásának összehasonlítása `-O0` és `-O2` kapcsolókkal, külön kitérve a konstans-összevonásra (*constant folding*, pl. `10 + 5` -> `15`).
