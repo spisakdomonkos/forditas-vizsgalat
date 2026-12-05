@@ -34,7 +34,7 @@ A vizsgálat menete:
 - **9. dia – Python bájtkód: Az `osszead.py` bájtkódja (`python -m dis`)**
   - *Miről beszélek:* A bájtkód-utasítások (`LOAD_CONST`, `STORE_FAST`, `BINARY_OP`, `RETURN_VALUE`) és a PVM veremműveleteinek működése.
 - **10. dia – Kód gyorsítótárazása: `__pycache__` és a `.pyc` fájlok szerepe**
-  - *Miről beszélek:* Hogyan jön létre importáláskor az `osszead.cpython-312.pyc`, mit tárol (verzió/magic number, időbélyeg, szerializált bájtkód), és mikor frissül.
+  - *Miről beszélek:* Hogyan jön létre importáláskor az `.pyc`, mit tárol (verzió/magic number, időbélyeg, szerializált bájtkód), és mikor frissül.
 - **11. dia – Összegzés: C és Python végrehajtási modell összevetése**
   - *Miről beszélek:* A táblázat pontjai mentén a kimeneti forma (`.exe` vs. `.pyc`), a modulkezelés (`ld` vs. futásidejű import) és az optimalizálás (`-O2` konstans-összevonás vs. futásidejű végrehajtás) összevetése.
 - **12. dia – Források és zárás**
